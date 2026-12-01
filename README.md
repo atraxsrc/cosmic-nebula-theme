@@ -175,6 +175,15 @@ carry it with charcoal text on top.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Nebula.zip](https://github.com/atraxsrc/cosmic-nebula-theme/releases/latest/download/Nebula.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Nebula to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/Nebula.ron`
 
 Or from a terminal in this folder, which takes the whole file:
